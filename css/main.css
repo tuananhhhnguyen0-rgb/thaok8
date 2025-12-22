@@ -115,6 +115,10 @@ h2::after {
 
 /*ÂM NHẠC*/
 .box {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+.box {
   border: 1px solid #fff5f8;
   padding: 20px;
   width:100%; 
@@ -201,4 +205,5 @@ h2::after {
         width: 150px;
         height: 150px;
     }
+
 }
