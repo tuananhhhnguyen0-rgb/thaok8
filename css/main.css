@@ -118,6 +118,7 @@ h2::after {
     display: flex;
     flex-direction: column;
     gap: 20px;
+}
 .box {
   border: 1px solid #fff5f8;
   padding: 20px;
@@ -207,3 +208,4 @@ h2::after {
     }
 
 }
+
