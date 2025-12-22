@@ -115,16 +115,11 @@ h2::after {
 
 /*ÂM NHẠC*/
 .box {
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-}
-.box {
   border: 1px solid #fff5f8;
   padding: 20px;
   width:100%; 
   height:315;
-  border-radius: 10%;
+  border-radius: 20px;
 } 
 .box {
     background-color: #fff5f8;
@@ -206,16 +201,11 @@ h2::after {
         width: 150px;
         height: 150px;
     }
-
+.box ul li {
+    display: flex;            
+    flex-direction: column;    
+    align-items: center;      
+    gap: 10px;                 
+    margin-bottom: 20px;
+    }
 }
-.nhac1{
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-    align-items: center;
-    text-align: center;
-    
-}
-
-
-
